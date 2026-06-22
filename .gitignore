@@ -1,0 +1,28 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+.DS_Store
+
+# VS / Rider
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+.vs/
+.idea/
+
+# Build output
+*.apk
+*.aab
+*.unitypackage
+
+# OS
+Thumbs.db
+Desktop.ini
